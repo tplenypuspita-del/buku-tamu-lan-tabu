@@ -1,0 +1,14 @@
+PROYEK BUKU TAMU YAYASAN LAN TABUR OKU TIMUR
+TAHAP 1 DARI 3 · REACT, AKUN DEMO, DAN UJI OLEH AGENT
+
+Kerjakan Tahap 1 di Google AI Studio Build. Baca PRD.md versi 1.1 dan data/akun_uas.json jika terlampir. Gunakan konteks prompt ini jika lampiran belum terbaca. Jika proyek sudah ada, periksa dan gunakan ulang struktur React serta kode yang sesuai. Pasang sendiri dependensi yang diperlukan, rapikan build, dan jalankan pengujian. Gunakan instalasi dan alat uji yang tersedia di proyek.
+
+Buat landing, formulir kunjungan, bukti, serta rekap. Pakai Yayasan Lan Tabur OKU Timur, beralamat Jl. Merdeka, Desa Purwodadi, Belitang Mulya, Kabupaten Ogan Komering Ulu Timur. Gunakan hijau hutan #153E34, gading #F7F4EB, judul serif, isi sans-serif, fokus keyboard, dan prefers-reduced-motion. Pada ponsel, judul dan tombol Isi Buku Tamu tampil sebelum foto. Pasang aset logo-lan-tabur-dan-unit.png dan foto-lokasi-lan-tabur.jpg bila tersedia. Lambang yayasan pada PNG tampil melalui area x 229, y 13 dengan ukuran 206 × 206 pada sumber 1.031 × 242 piksel.
+
+Tamu dapat mengisi formulir tanpa login. Nama, tujuan, dan keperluan wajib. Asal atau instansi serta catatan opsional. Pilihan tujuan berasal dari konfigurasi yang mencakup Kantor Yayasan, TK Islam Terpadu Lan Tabur, SDIT Lan Tabur, dan SMP IT Boarding School. Batasi nama dan asal 65 karakter serta catatan 250 karakter. Setelah kirim, tampilkan nomor bukti dan waktu. Siapkan pencarian nama, filter unit dan tanggal, serta tampilan kosong pada rekap.
+
+Siapkan akses Petugas UAS dengan email petugas@lantabur.test dan kata sandi LT-UAS-2026!. Buat layar Masuk Petugas, validasi, sesi simulasi, dan logout. Rekap serta Reset Data UAS terbuka setelah login demo. Gunakan localStorage uas-lan-tabur-demo-v1 yang diberi label Simulasi lokal. Buka dari landing atau ?demo=1. Data awal adalah Rani Contoh LT-003, Bayu Contoh LT-002, dan Nisa Contoh LT-001. Tombol Isi Data Contoh mengisi Dina Contoh, tujuan TK, keperluan Konsultasi. Reset mengembalikan tiga entri awal.
+
+Uji sendiri build dan alur dengan alat yang tersedia. Coba kata sandi salah, akses rekap tanpa sesi, login dengan akun demo, formulir kosong, serta kirim Dina Contoh. Periksa bukti LT-004, rekap 4 entri, hasil pencarian Dina 1 entri, filter, muat ulang, logout, dan reset. Cek ponsel. Perbaiki kegagalan yang dapat ditangani lalu ulangi uji. Jika alat browser belum tersedia, gunakan uji programatis yang dapat dijalankan dan catat pemeriksaan UI yang masih belum diuji.
+
+Buat atau perbarui dokumentasi/LOG_PENGEMBANGAN.md untuk T01 dan dokumentasi/DAFTAR_AKUN_UAS.md. Laporkan dependensi beserta versi, berkas yang berubah, akun yang disiapkan, uji yang benar-benar dilakukan, hasilnya, dan status. Catat login sebagai simulasi Tahap 1. Setelah selesai dan menguji pekerjaan, tunggu instruksi Tahap 2. Saya hanya perlu menerima ringkasan dan menyampaikan revisi bila ada.

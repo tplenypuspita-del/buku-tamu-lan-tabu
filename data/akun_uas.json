@@ -1,0 +1,16 @@
+{
+  "cakupan": "UAS fiktif dan boleh dibagikan kepada dosen",
+  "petugas": {
+    "idFixture": "uasLanTabur-petugas",
+    "peran": "Petugas UAS",
+    "email": "petugas@lantabur.test",
+    "kataSandi": "LT-UAS-2026!",
+    "cakupan": "uasLanTabur/main"
+  },
+  "jalurLain": [
+    {
+      "peran": "Tamu",
+      "metode": "Formulir publik tanpa akun"
+    }
+  ]
+}

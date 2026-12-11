@@ -1,0 +1,39 @@
+{
+  "mode": "simulasi",
+  "kunjungan": [
+    {
+      "id": "LT-003",
+      "nama": "Rani Contoh",
+      "asal": "Wali murid",
+      "tujuanId": "tk",
+      "keperluanId": "konsultasi",
+      "catatan": "",
+      "waktu": "2026-12-11T09:20:00+07:00"
+    },
+    {
+      "id": "LT-002",
+      "nama": "Bayu Contoh",
+      "asal": "Mitra Contoh",
+      "tujuanId": "yayasan",
+      "keperluanId": "kerja-sama",
+      "catatan": "",
+      "waktu": "2026-12-11T08:35:00+07:00"
+    },
+    {
+      "id": "LT-001",
+      "nama": "Nisa Contoh",
+      "asal": "Wali murid",
+      "tujuanId": "sd",
+      "keperluanId": "administrasi",
+      "catatan": "",
+      "waktu": "2026-12-10T10:10:00+07:00"
+    }
+  ],
+  "isianUji": {
+    "nama": "Dina Contoh",
+    "asal": "Wali murid",
+    "tujuanId": "tk",
+    "keperluanId": "konsultasi",
+    "catatan": "Menanyakan jadwal pertemuan."
+  }
+}

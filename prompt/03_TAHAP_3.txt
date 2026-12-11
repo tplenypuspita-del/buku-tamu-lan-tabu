@@ -1,0 +1,8 @@
+PROYEK BUKU TAMU YAYASAN LAN TABUR OKU TIMUR
+TAHAP 3 DARI 3 · PUBLISH, UJI DOSEN, DAN DAFTAR AKUN
+
+Tinjau PRD.md serta log T01 dan T02. Selesaikan perbaikan UAS, jalankan build rilis, lalu terbitkan lewat Publish di Google AI Studio sejauh tindakan itu tersedia dan diizinkan. Bila UI mengharuskan pemilik menekan Publish atau memberi persetujuan platform, beri instruksi satu langkah yang diperlukan. Setelah memperoleh URL rilis, lanjutkan uji dan dokumentasi.
+
+Buka URL hasil Publish dari sesi peramban bersih. Uji jalur tamu dari formulir sampai bukti. Masuk sebagai petugas@lantabur.test dengan kata sandi LT-UAS-2026!, periksa rekap, cari dan saring kunjungan, logout, serta cek rekap memerlukan login. Uji Reset Data UAS lalu pulihkan fixture agar dosen bisa memulai dari kondisi awal. Periksa ponsel. Jika kredensial fixture telah disesuaikan karena kendala teknis, pakai kredensial yang berhasil diuji pada URL itu.
+
+Finalkan dokumentasi/DAFTAR_AKUN_UAS.md. Isi URL Publish, mode penyimpanan, tanggal dan bukti pengujian, jalur tanpa akun untuk tamu, email dan kata sandi petugas, dan fitur tiap peran. Berikan ringkasannya dalam balasan akhir untuk kolom link dan akses akun pada spreadsheet. Isi LAPORAN_PENGEMBANGAN.md dan T03 dari log aktual. Laporkan uji yang belum berjalan dengan statusnya. Klaim siap dicoba dosen setelah URL dan akses petugas berhasil diuji.

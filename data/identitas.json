@@ -1,0 +1,65 @@
+{
+  "nama": "Yayasan Lan Tabur OKU Timur",
+  "npyp": "AW9160",
+  "alamat": {
+    "jalan": "Jl. Merdeka",
+    "kecamatan": "Belitang Mulya",
+    "kotaKabupaten": "Kabupaten Ogan Komering Ulu Timur",
+    "provinsi": "Sumatera Selatan",
+    "desa": "Desa Purwodadi",
+    "kodePos": "32185"
+  },
+  "emailTercantum": "sitlantabur@gmail.com",
+  "sumberProfil": "https://vervalyayasan.data.kemendikdasmen.go.id/index.php/Chome/profil?yayasan_id=936BD237-16F9-4A85-8004-3737E6EBFDE6",
+  "tujuanKunjungan": [
+    {
+      "id": "yayasan",
+      "label": "Kantor Yayasan",
+      "aktif": true,
+      "sumber": "Tujuan administrasi pada rancangan"
+    },
+    {
+      "id": "tk",
+      "label": "TK Islam Terpadu Lan Tabur",
+      "aktif": true,
+      "npsn": "69906539",
+      "sumber": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69906539"
+    },
+    {
+      "id": "sd",
+      "label": "SDIT Lan Tabur",
+      "aktif": true,
+      "npsn": "69962162",
+      "sumber": "https://referensi.data.kemendikdasmen.go.id/pendidikan/npsn/69962162"
+    },
+    {
+      "id": "smp",
+      "label": "SMP IT Boarding School",
+      "aktif": true,
+      "sumber": "Lembar logo dari pengguna dan persetujuan rancangan"
+    }
+  ],
+  "keperluan": [
+    {
+      "id": "administrasi",
+      "label": "Administrasi"
+    },
+    {
+      "id": "konsultasi",
+      "label": "Konsultasi"
+    },
+    {
+      "id": "silaturahmi",
+      "label": "Silaturahmi"
+    },
+    {
+      "id": "kerja-sama",
+      "label": "Kerja sama"
+    },
+    {
+      "id": "lainnya",
+      "label": "Lainnya"
+    }
+  ],
+  "zonaWaktu": "Asia/Jakarta"
+}

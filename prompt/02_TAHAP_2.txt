@@ -1,0 +1,12 @@
+PROYEK BUKU TAMU YAYASAN LAN TABUR OKU TIMUR
+TAHAP 2 DARI 3 · FIRESTORE, AKUN TERHUBUNG, DAN UJI OLEH AGENT
+
+Lanjutkan Tahap 2 dari PRD.md versi 1.1 dan log T01. Gunakan implementasi React yang ada. Pasang sendiri dependensi yang dipakai. Hubungkan Firebase dan Firestore melalui integrasi yang tersedia pada proyek. Gunakan namespace uasLanTabur/main untuk data fiktif UAS. Jaga akses rekap dan reset melalui verifikasi peran petugas pada server.
+
+Buat seed idempoten dan jalankan sendiri. Prioritaskan Firebase Authentication Email/Password dengan akun petugas@lantabur.test dan kata sandi LT-UAS-2026!. Buat pengguna Firebase dan profil Petugas UAS yang berlingkup pada aplikasi ini melalui akses tepercaya yang tersedia. Pastikan login aktif dengan kredensial itu. Gunakan fixture untuk membuat data kunjungan awal. Catat perintah seed dan hasilnya. Sediakan Reset Data UAS pada aksi petugas yang hanya memulihkan fixture aplikasi ini.
+
+Jika provisioning Firebase Auth terbatas tetapi Firestore dapat dipakai server, pilih login demo server dengan kata sandi ter-hash dan sesi HTTP-only sebagai jalur rilis. Terapkan satu jalur terhubung. Gunakan kredensial yang sama dalam daftar dosen. Jika Google meminta persetujuan yang hanya bisa diberikan pemilik akun, catat tindakan platform dan terus kerjakan bagian lain, termasuk uji simulasi. Laporkan keadaan Firestore sesuai hasil sebenarnya.
+
+Validasi kiriman pada server dan simpan waktu server. Permintaan berulang dengan kunci pengiriman yang sama menghasilkan satu kunjungan dan satu bukti tetap. Di URL UAS bertanda ?demo=1, gunakan data fiktif Firestore ketika mode terhubung telah aktif. Cek filter WIB, pencarian, dan ketepatan rekap. Cek bahwa mode lokal tetap berlabel bila menjadi jalur sementara.
+
+Jalankan seed dua kali, build, dan pengujian. Buktikan submit dari sesi tamu, baca dari sesi petugas lain, login salah, akses rekap tanpa sesi ditolak, kirim ulang tanpa duplikasi, serta reset yang aman. Perbaiki temuan dan ulangi. Isi LOG_PENGEMBANGAN.md pada T02 serta status akun dan penyimpanan pada DAFTAR_AKUN_UAS.md. Catat uji sesuai alat dan hasil aktual. Setelah melaporkan, tunggu instruksi Tahap 3.
